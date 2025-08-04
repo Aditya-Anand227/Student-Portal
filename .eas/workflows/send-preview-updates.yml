@@ -1,0 +1,15 @@
+name: Send preview updates
+
+on:
+  push:
+    branches: ['aditya/portal']
+
+jobs:
+  send_preview_updates:
+    name: Send preview updates
+    type: update
+    params:
+      channel: preview
+      message: "Preview update from development branch"
+      autoPublish: true
+      platform: all

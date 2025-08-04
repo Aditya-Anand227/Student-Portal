@@ -1,0 +1,3 @@
+export const SHOW_TAB_ONLY = 'SHOW_TAB_ONLY';
+export const SHOW_DRAWER_ONLY = 'SHOW_DRAWER_ONLY';
+export const SHOW_BOTH_DRAWER_TAB = 'SHOW_BOTH_DRAWER_TAB';
